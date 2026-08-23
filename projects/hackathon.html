@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>BigView — Pearl Hack — Monika Bagyal</title>
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="../assets/css/theme.css" rel="stylesheet">
+</head>
+<body>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">&larr; Back to portfolio</a>
+    <a class="brand" href="../index.html">Monika Bagyal</a>
+  </div>
+
+  <main class="detail">
+    <div class="detail-hero">
+      <span class="badge">NLP</span>
+      <h1>Pearl Hack — Annual Hackathon at UNC Chapel Hill</h1>
+      <p class="lede">Simplifying daily buying decisions by getting insights from online reviews faster — surfacing what people say about the exact item you care about, instead of a blended overall rating.</p>
+      <div class="meta-row">
+        <span class="meta-pill">Feb 2020</span>
+        <a class="meta-pill link" href="https://github.com/Minsifye/BigView" target="_blank" rel="noopener">Github &#8599;</a><a class="meta-pill link" href="https://minsifye.github.io/BigView/" target="_blank" rel="noopener">Project Site &#8599;</a>
+      </div>
+    </div>
+
+    <div class="detail-image"><img src="../assets/img/portfolio/t-hackathon.jpg" alt="Pearl Hack — Annual Hackathon at UNC Chapel Hill"></div>
+
+    <div class="detail-grid">
+      <div>
+        <div class="block"><h3 class="block-title">Project Requirements</h3>
+        <p><em>Shopping online is part of daily life, and wading through reviews to decide whether to buy is overwhelming. BigView surfaces insights from textual review data, whether that's Google Reviews before a restaurant visit or Amazon reviews before a purchase, so a rating alone doesn't have to tell the whole story.</em></p></div>
+      </div>
+      <div>
+        <div class="block"><h3 class="block-title">Techniques</h3>
+        <p><em>Implemented on "Cheesecake Factory" Yelp reviews (465 reviews).</em></p>
+        <ul>
+          <li>Fetched only relevant reviews from a large Yelp dataset; cleaned and transformed data with pandas.</li>
+          <li>Text cleaning, normalization, tokenization, stopword removal, bag of words.</li>
+          <li>Generated word clouds, bar plots on bag-of-words, and a timeline of average ratings.</li>
+        </ul></div>
+        <div class="block"><h3 class="block-title">Skills Required</h3><div class="chip-cloud"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">numPy</span><span class="chip">seaborn</span><span class="chip">NLP</span><span class="chip">WordCloud</span></div></div>
+        <div class="block"><h3 class="block-title">Challenges</h3>
+        <ul>
+          <li>Sourcing real review data — picking a sample with enough reviews from a huge Yelp dataset.</li>
+          <li>Cleaning and transforming text with NLP.</li>
+          <li>Creating a front end to surface insights from text.</li>
+        </ul>
+        <p><em>Completed using Jupyter Notebook.</em></p></div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="page-end">
+    <span>&copy; Monika Bagyal</span>
+    <a href="../index.html">Back to portfolio</a>
+  </footer>
+</body>
+</html>
