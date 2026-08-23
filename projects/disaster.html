@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Disaster Response Pipeline — Monika Bagyal</title>
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="../assets/css/theme.css" rel="stylesheet">
+</head>
+<body>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">&larr; Back to portfolio</a>
+    <a class="brand" href="../index.html">Monika Bagyal</a>
+  </div>
+
+  <main class="detail">
+    <div class="detail-hero">
+      <span class="badge">Classification</span>
+      <h1>Disaster Response Pipeline Project</h1>
+      <p class="lede">Analyze disaster data from Figure Eight to build a model for an API that classifies disaster messages. Completed under the Udacity Data Scientist Nanodegree.</p>
+      <div class="meta-row">
+        <span class="meta-pill">March 2020</span>
+        <a class="meta-pill link" href="https://github.com/Minsifye/Disaster_Response_Project" target="_blank" rel="noopener">Github &#8599;</a>
+      </div>
+    </div>
+
+    <div class="detail-image"><img src="../assets/img/portfolio/disaster.jpg" alt="Disaster Response Pipeline Project"></div>
+
+    <div class="detail-grid">
+      <div>
+        <div class="block"><h3 class="block-title">Project Requirements</h3>
+        <p><em>Performing given tasks to build a disaster response pipeline system.</em></p>
+        <ul>
+          <li>Create an ETL pipeline for a data engineering job and a Machine Learning pipeline to train a model that reads text data and predicts 36 classification categories.</li>
+          <li>Create a front-end application using Flask that predicts disaster category given message content.</li>
+          <li>Showcase visualization and model disaster category prediction on a webpage.</li>
+        </ul></div>
+        <div class="block"><h3 class="block-title">Skills Required</h3><div class="chip-cloud"><span class="chip">Python</span><span class="chip">sqlalchemy</span><span class="chip">pandas</span><span class="chip">plotly</span><span class="chip">Matplotlib</span><span class="chip">numPy</span><span class="chip">NLP</span><span class="chip">MultiOutputClassifier</span><span class="chip">AdaBoostClassifier</span><span class="chip">RandomForestClassifier</span><span class="chip">OneVsRestClassifier</span><span class="chip">LinearSVC</span><span class="chip">GridSearchCV</span><span class="chip">Pipeline</span><span class="chip">pickle</span><span class="chip">Flask</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
+      </div>
+      <div>
+        <div class="block"><h3 class="block-title">ETL Pipeline</h3><ul><li>Building a data cleaning pipeline as a python script.</li><li>Loads messages and categories datasets, merges them, cleans it, and saves it in an SQLite database.</li></ul></div>
+        <div class="block"><h3 class="block-title">ML Pipeline</h3><ul><li>Building a machine learning pipeline as a python script.</li><li>Loads data from the SQLite database, splits the dataset into training and test sets.</li><li>Builds a text processing and machine learning pipeline, trains and tunes a model using GridSearchCV.</li><li>Outputs results on the test set and exports the final model as a pickle file.</li></ul></div>
+        <div class="block"><h3 class="block-title">Flask Web App</h3><ul><li>Adds data visualizations using Plotly in the web app (locally deployed).</li></ul></div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="page-end">
+    <span>&copy; Monika Bagyal</span>
+    <a href="../index.html">Back to portfolio</a>
+  </footer>
+</body>
+</html>
