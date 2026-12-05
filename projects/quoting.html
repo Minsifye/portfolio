@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Multi-Agent Inventory and Quoting System — Monika Bagyal</title>
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="../assets/css/theme.css" rel="stylesheet">
+</head>
+<body>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">&larr; Back to portfolio</a>
+    <a class="brand" href="../index.html">Monika Bagyal</a>
+  </div>
+
+  <main class="detail">
+    <div class="detail-hero">
+      <span class="badge">Agentic AI</span>
+      <h1>Multi-Agent Inventory and Quoting System</h1>
+      <p class="lede">A team of five LLM agents reads a customer&#x27;s free-text paper-supply request, checks stock and supplier lead times, prices a quote with bulk discounts, and records the sale in a SQLite database. It writes a customer-safe reply for each request.</p>
+      <div class="meta-row">
+        <span class="meta-pill">Oct 2026</span>
+        <span class="meta-pill">Udacity Agentic AI Nanodegree</span>
+        <a class="meta-pill link" href="https://github.com/Minsifye/multi-agent-inventory-quoting-system" target="_blank" rel="noopener">GitHub &#8599;</a>
+      </div>
+    </div>
+
+    <div class="detail-grid">
+      <div>
+        <div class="block"><h3 class="block-title">What It Does</h3>
+        <ul>
+          <li>Map messy free-text requests to exact catalog items.</li>
+          <li>Check stock and supplier lead times against the customer&#x27;s deadline, and place restock orders.</li>
+          <li>Quote with 5% / 10% / 15% bulk discounts informed by similar historical quotes.</li>
+          <li>Fulfill orders partially when only some items are available, and explain every declined item.</li>
+          <li>Produce an internal business-advisor memo, keeping costs, margins and cash out of customer replies (0 of 20 replies leaked internal data).</li>
+        </ul></div>
+      </div>
+      <div>
+        <div class="block"><h3 class="block-title">Skills Used</h3><div class="chip-cloud"><span class="chip">Python</span><span class="chip">smolagents</span><span class="chip">Multi-agent systems</span><span class="chip">SQLite</span><span class="chip">SQLAlchemy</span><span class="chip">pandas</span><span class="chip">OpenAI-compatible API</span></div></div>
+        <p>Full architecture, setup steps and design decisions are in the <a href="https://github.com/Minsifye/multi-agent-inventory-quoting-system" target="_blank" rel="noopener">GitHub README</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-end">
+    <span>&copy; Monika Bagyal</span>
+    <a href="../index.html">Back to portfolio</a>
+  </footer>
+</body>
+</html>

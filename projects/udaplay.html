@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>UdaPlay: Video Game Research Agent — Monika Bagyal</title>
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="../assets/css/theme.css" rel="stylesheet">
+</head>
+<body>
+  <div class="topbar">
+    <a class="back" href="../index.html#projects">&larr; Back to portfolio</a>
+    <a class="brand" href="../index.html">Monika Bagyal</a>
+  </div>
+
+  <main class="detail">
+    <div class="detail-hero">
+      <span class="badge">Agentic AI</span>
+      <h1>UdaPlay: Video Game Research Agent</h1>
+      <p class="lede">UdaPlay answers natural-language questions about video games. It searches a local vector database first, uses an LLM judge to decide whether those results are good enough, and falls back to live web search only when they aren&#x27;t. Every answer cites its source and states a confidence level.</p>
+      <div class="meta-row">
+        <span class="meta-pill">Oct 2026</span>
+        <span class="meta-pill">Udacity Agentic AI Nanodegree</span>
+        <a class="meta-pill link" href="https://github.com/Minsifye/udaplay-game-research-agent" target="_blank" rel="noopener">GitHub &#8599;</a>
+      </div>
+    </div>
+
+    <div class="detail-grid">
+      <div>
+        <div class="block"><h3 class="block-title">What It Does</h3>
+        <ul>
+          <li>Two-tier retrieval: a ChromaDB vector store of 15 games (RAG), then Tavily web search as a fallback.</li>
+          <li>Self-evaluate retrieval quality with an LLM judge instead of trusting top-k results blindly.</li>
+          <li>Return answers with source citations and a High / Medium / Low confidence rating.</li>
+          <li>Remember earlier questions in a session, plus optional long-term memory of facts learned from the web.</li>
+        </ul></div>
+      </div>
+      <div>
+        <div class="block"><h3 class="block-title">Skills Used</h3><div class="chip-cloud"><span class="chip">Python</span><span class="chip">ChromaDB</span><span class="chip">RAG</span><span class="chip">Tavily</span><span class="chip">OpenAI API</span><span class="chip">Pydantic</span><span class="chip">LLM-as-judge</span><span class="chip">Agent memory</span></div></div>
+        <p>Full architecture, setup steps and design decisions are in the <a href="https://github.com/Minsifye/udaplay-game-research-agent" target="_blank" rel="noopener">GitHub README</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="page-end">
+    <span>&copy; Monika Bagyal</span>
+    <a href="../index.html">Back to portfolio</a>
+  </footer>
+</body>
+</html>
